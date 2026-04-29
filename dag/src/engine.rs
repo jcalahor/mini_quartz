@@ -3,7 +3,7 @@ use crate::expr::Expr;
 use std::collections::HashMap;
 use std::collections::HashSet;
 
-#[derive(Debug)]
+#[derive(Debug, Clone, Copy)]
 pub struct Change {
     pub id: uuid::Uuid,
     pub key: &'static str,
@@ -83,7 +83,7 @@ impl Engine {
                 if (new_val - old_val).abs() > f32::EPSILON {
                     self.values.insert(*node, new_val);
 
-                    changes.push(RawChange  {
+                    changes.push(RawChange {
                         key: node,
                         value: new_val,
                     });

@@ -1,16 +1,13 @@
 [package]
 name = "dag"
 version = "0.1.0"
-edition = "2024"
+edition = "2021"
 
 [lib]
 name = "dag"
 path = "src/lib.rs"
 
-[[bin]]
-name = "dag"
-path = "src/main.rs"
-required-features = []
-
 [dependencies]
 uuid = { version = "1.0", features = ["v4"] }
+tokio = { version = "1.0", features = ["sync"] }
+paste = "1.0"

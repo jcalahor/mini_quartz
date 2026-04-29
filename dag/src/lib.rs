@@ -5,7 +5,7 @@ mod macros;
 mod parser;
 
 // Re-export the main components that users need
-pub use engine::{Engine, Change};
+pub use engine::{Change, Engine};
 pub use expr::Expr;
 pub use parser::Parser;
 
